@@ -1,0 +1,43 @@
+# Prerequisites
+build/
+bin/
+lib/
+*.so
+*.pyd
+*.dylib
+*.dll
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+.env
+.pytest_cache/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+CMakeConfigureLog.yaml
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
